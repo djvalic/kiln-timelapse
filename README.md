@@ -59,10 +59,12 @@ than upstream's for it. More render threads: `-threads 2` in Fluidd's
 
 ## ffmpeg
 
-`ffmpeg/` holds ffmpeg 6.1.5 with x264, built from source with Kiln OS's
+`ffmpeg/` holds ffmpeg 6.1.7 with x264, built from source with Kiln OS's
 toolchain by `tools/build_ffmpeg.sh` (options: `tools/ffmpeg.config`, only
-what timelapses need: JPEG frames in, H.264 MP4 out, rotate/flip). Kiln OS
-itself has no ffmpeg. `ffmpeg/SOURCES` names the source archives; they are
+what timelapses need: JPEG frames in, H.264 MP4 out, rotate/flip). The
+script pins ffmpeg.org's release archive by sha256 (newer than Buildroot's
+ffmpeg package) and builds it with Buildroot's package. Kiln OS itself has
+no ffmpeg. `ffmpeg/SOURCES` names the source archives; they are
 attached to this repository's `ffmpeg-sources` release.
 
 ## Files

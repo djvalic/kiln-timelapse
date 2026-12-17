@@ -1,6 +1,9 @@
-Built from source by tools/build_ffmpeg.sh (Kiln OS v0.0.5-4-gf475bd8).
+Built from source by tools/build_ffmpeg.sh (Kiln OS v1.3.0-rc4-49-g119dfe0e, Buildroot 2026.02.3).
 Licence: GPL-2.0-or-later (ffmpeg with --enable-gpl, x264).
 Source archives (attached to this repository's releases):
-  ffmpeg-6.1.5  https://ffmpeg.org/releases
+  ffmpeg-6.1.7  https://ffmpeg.org/releases  sha256 bda602e66efa78163a8c6d3280b984f75e680d6fe4d521761fa8d72c816e2e08
+    patch: Buildroot package/ffmpeg/0002-avcodec-vaapi_h264-skip-decode-if-pic-has-no-slices.patch
+    patch: Buildroot package/ffmpeg/0003-libavutil-Fix-mips-build.patch
+    patch: Buildroot package/ffmpeg/0004-configure-add-extralibs-to-extralibs_xxx.patch
   x264-baee400fa9ced6f5481a728138fed6e867b0ff7f  https://code.videolan.org/videolan/x264.git
 Options: tools/ffmpeg.config
