@@ -1,5 +1,13 @@
 # Changelog
 
+## kiln-timelapse 1.0.4 (Kiln OS plugin)
+
+- `TIMELAPSE_TAKE_FRAME` reads the extruder position as
+  `gcode_position[printer.gcode_move.axis_map.E]` instead of `gcode_position.e`, which Klipper
+  deprecated on 20251106 (extra axes can move E off index 3). Where Klipper has no `axis_map`
+  (older builds such as zMod's), it uses index 3 as before. Checked on Klipper 9ef7a5b01
+  (Kiln OS 1.3), 29d4ec2d6 (Kiln OS 1.2.x) and kiln-host, which all publish `axis_map`.
+
 ## kiln-timelapse 1.0.3 (Kiln OS plugin)
 
 - ffmpeg 6.1.5 -> 6.1.7, the 6.1 branch's security fixes. `tools/build_ffmpeg.sh` pins ffmpeg.org's

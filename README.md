@@ -72,7 +72,7 @@ attached to this repository's `ffmpeg-sources` release.
 | File | What |
 |---|---|
 | `plugin.json`, `plugin.cfg` | Plugin metadata; includes `timelapse.cfg` |
-| `timelapse.cfg` | moonraker-timelapse's Klipper macros (unchanged) |
+| `timelapse.cfg` | moonraker-timelapse's Klipper macros (one change, see `UPSTREAM`) |
 | `moonraker/components/timelapse.py` | moonraker-timelapse's component, with Kiln changes for the printer's small CPU (listed in `UPSTREAM`) |
 | `moonraker/components/timelapse_zip.py` | Save Frames zip, run by the component as a low-priority process |
 | `moonraker.conf` | `[timelapse]` paths for the AD5X, and the update entry |

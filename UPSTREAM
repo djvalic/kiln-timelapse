@@ -2,7 +2,11 @@ moonraker/components/timelapse.py and timelapse.cfg are copies of
 https://github.com/mainsail-crew/moonraker-timelapse at commit
 c7fff11e542b95e0e15b8bb1443cea8159ac0274 (GPL-3.0, Christoph Frei, Alex Zellner).
 
-timelapse.cfg is unchanged. timelapse.py has these Kiln changes, each marked
+timelapse.cfg has one Kiln change, marked "Kiln:": TIMELAPSE_TAKE_FRAME reads
+E from gcode_position by gcode_move's axis_map (Klipper deprecated
+gcode_position.e on 20251106), index 3 where Klipper has no axis_map.
+
+timelapse.py has these Kiln changes, each marked
 "Kiln:" in the code (Kiln OS issue #40: "Save Frames" zipped 725 frames,
 117 MB, in Moonraker's event loop, which blocked it for 15 s and starved the
 printer enough that Klipper's MCU shut down with "Timer too close"):
